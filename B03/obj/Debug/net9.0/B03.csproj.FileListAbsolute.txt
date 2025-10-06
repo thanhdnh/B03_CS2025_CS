@@ -1,0 +1,14 @@
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/bin/Debug/net9.0/B03
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/bin/Debug/net9.0/B03.deps.json
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/bin/Debug/net9.0/B03.runtimeconfig.json
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/bin/Debug/net9.0/B03.dll
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/bin/Debug/net9.0/B03.pdb
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.AssemblyInfoInputs.cache
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.AssemblyInfo.cs
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.csproj.CoreCompileInputs.cache
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.dll
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/refint/B03.dll
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.pdb
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/B03.genruntimeconfig.cache
+/Users/hoangthanh/Documents/CSharp_2025_CS/B03/B03/obj/Debug/net9.0/ref/B03.dll
